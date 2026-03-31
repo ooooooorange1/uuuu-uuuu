@@ -1,0 +1,5 @@
+{
+  "name": "代餐设定生成器",
+  "description": "输入代餐小文段，自动生成 Char、User 和世界书设定，支持自定义 API 和 Prompts，一键导出 SillyTavern 兼容格式。",
+  "requestFramePermissions": []
+}
